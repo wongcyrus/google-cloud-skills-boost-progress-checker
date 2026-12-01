@@ -1,6 +1,6 @@
 ,ID,Complete All,Finished,Getting Started with Google Kubernetes Engine,Google Cloud Fundamentals: Core Infrastructure,Essential Google Cloud Infrastructure: Foundation,Essential Google Cloud Infrastructure: Core Services,Optimize Costs for Google Kubernetes Engine,Build Infrastructure with Terraform on Google Cloud
 48,240076166,No,0,,,,,,
-0,250002058,No,3,X,X,X,,,
+0,250002058,No,4,X,X,X,,,X
 17,250003922,Yes,6,X,X,X,X,X,X
 40,250016155,Yes,6,X,X,X,X,X,X
 8,250016978,Yes,6,X,X,X,X,X,X
@@ -29,7 +29,7 @@
 36,250216860,No,1,,X,,,,
 46,250231955,No,0,,,,,,
 23,250235862,No,0,,,,,,
-19,250250576,No,3,X,X,X,,,
+19,250250576,No,4,X,X,X,,,X
 15,250266200,No,0,,,,,,
 2,250267012,Yes,6,X,X,X,X,X,X
 3,250280581,Yes,6,X,X,X,X,X,X
